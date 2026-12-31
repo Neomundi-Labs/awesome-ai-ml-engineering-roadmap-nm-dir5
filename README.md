@@ -291,6 +291,7 @@ def run_experiment(model, X_train, X_test, y_train, y_test, params: dict):
 - [Hugging Face NLP Course](https://huggingface.co/learn/nlp-course) — Transformers and NLP from the source.
 - [Stanford CS229 Machine Learning](https://cs229.stanford.edu/) — Andrew Ng's legendary ML course materials.
 - [LangChain Documentation](https://python.langchain.com/) — Build LLM-powered applications.
+- [MLflow measurement integration](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/mlflow) — Documents how to connect MLflow experiments with AI behavior measurements.
 
 ### Accredited Courses with Verifiable Certificates
 - 🧠 **AI & GPT Engineering:** [Zero to Hero with GPT-3 & Python](https://www.lucebra.com/courses/zero-to-hero-with-gpt3-python-building-cuttingedge-ai) — Hands-on OpenAI SDK, prompt patterns, and production deployment.
